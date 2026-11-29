@@ -1,0 +1,179 @@
+{
+  "model": "ali/qwen3.7-plus",
+  "policy": "keep_all_cs.SE_and_semantically_filter_cs.AI_for_SemOpt",
+  "input_records": 29,
+  "input_total": 28,
+  "cs.SE_kept": 1,
+  "cs.AI_candidates": 27,
+  "cs.AI_kept": 1,
+  "output_total": 2,
+  "filter_usage": {
+    "prompt_tokens": 9911,
+    "completion_tokens": 7232,
+    "total_tokens": 17143
+  },
+  "cs.AI_decisions": [
+    {
+      "id": "2611.33263",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "心理健康安全垂直应用，无通用agent方法贡献。"
+    },
+    {
+      "id": "2611.33303",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "逻辑推理数据生成与模型训练，无agent架构或方法。"
+    },
+    {
+      "id": "2611.33304",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "视觉与语言模型内部表示收敛性分析，无agent相关研究。"
+    },
+    {
+      "id": "2611.33322",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "LLM品牌记忆与分类准确性评估，无agent方法。"
+    },
+    {
+      "id": "2611.33497",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "RAG长文本生成约束对齐，虽涉及RAG但无通用agent架构贡献。"
+    },
+    {
+      "id": "2611.33555",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "AI同行评审检测，垂直应用且无通用agent方法。"
+    },
+    {
+      "id": "2611.33594",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "多模态嵌入相似性评估benchmark，无agent研究。"
+    },
+    {
+      "id": "2611.33615",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "视觉学习对数字感影响的认知科学研究，无agent。"
+    },
+    {
+      "id": "2611.33679",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "LLM推理加速与KV cache优化，纯模型推理技术无agent。"
+    },
+    {
+      "id": "2611.33715",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "多论文到PPT生成框架，垂直应用无通用agent方法。"
+    },
+    {
+      "id": "2611.33745",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "机器人操作反事实世界模型，无LLM agent相关研究。"
+    },
+    {
+      "id": "2611.33764",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "建筑能源控制强化学习，垂直应用无LLM agent。"
+    },
+    {
+      "id": "2611.33775",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "医疗VLM交互诊断benchmark，医疗垂直应用无通用方法贡献。"
+    },
+    {
+      "id": "2611.33788",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "医疗EHR数据生成框架，垂直应用无agent。"
+    },
+    {
+      "id": "2611.33813",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "神经网络控制系统安全证书修复，控制理论无agent。"
+    },
+    {
+      "id": "2611.33818",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "手语生成最优传输方法，垂直应用无agent。"
+    },
+    {
+      "id": "2611.33946",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "HVAC控制成本与服务要求优化，控制与数学优化无agent。"
+    },
+    {
+      "id": "2611.34011",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "言语行为伦理中的撤回形式化，无agent研究。"
+    },
+    {
+      "id": "2611.34068",
+      "relevant": true,
+      "score": 0.65,
+      "reason_zh": "分析推理模型trace与最终输出不一致及token截断等失败模式，对agent推理规划与harness输出解析有实证启发。"
+    },
+    {
+      "id": "2611.34190",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "LLM多次采样下的水印技术，对agent设计启发不大。"
+    },
+    {
+      "id": "2611.34247",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "医疗领域的LLM预测能力评估，属于垂直应用且无通用agent方法贡献。"
+    },
+    {
+      "id": "2611.34248",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "强化学习中不确定性的可解释性研究，不涉及LLM agent或代码优化。"
+    },
+    {
+      "id": "2611.34432",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "航空安全领域的知识提取评估，仅将LLM作为垂直任务工具，无通用agent方法。"
+    },
+    {
+      "id": "2611.34563",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "工业物联网与边缘AI在乳制品加工中的应用，无agent架构或方法贡献。"
+    },
+    {
+      "id": "2611.34612",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "研究神经网络权重空间编辑与推理增强，属于模型层面的优化而非LLM agent。"
+    },
+    {
+      "id": "2611.34698",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "提出基于失败反馈的VLA模型后训练数据飞轮，偏向模型训练机制，对推理时LLM agent的迁移价值有限。"
+    },
+    {
+      "id": "2611.34708",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "时序知识图谱中新兴实体的推理方法，与LLM agent或代码优化无关。"
+    }
+  ]
+}
