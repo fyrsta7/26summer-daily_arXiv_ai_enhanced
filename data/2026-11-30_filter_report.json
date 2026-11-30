@@ -1,0 +1,173 @@
+{
+  "model": "ali/qwen3.7-plus",
+  "policy": "keep_all_cs.SE_and_semantically_filter_cs.AI_for_SemOpt",
+  "input_records": 29,
+  "input_total": 28,
+  "cs.SE_kept": 2,
+  "cs.AI_candidates": 26,
+  "cs.AI_kept": 1,
+  "output_total": 3,
+  "filter_usage": {
+    "prompt_tokens": 9464,
+    "completion_tokens": 7574,
+    "total_tokens": 17038
+  },
+  "cs.AI_decisions": [
+    {
+      "id": "2611.33263",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "心理健康安全评估与短推理模型训练，属于垂直领域应用且无通用agent方法贡献。"
+    },
+    {
+      "id": "2611.33303",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "逻辑推理数据生成与证明深度认证，侧重于模型训练数据构造，不涉及agent架构或方法。"
+    },
+    {
+      "id": "2611.33304",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "视觉与语言模型内部表示的Jacobian空间收敛性分析，属于模型机理研究，无agent相关内容。"
+    },
+    {
+      "id": "2611.33322",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "LLM品牌召回与分类准确性审计，属于模型能力评估，无agent方法贡献。"
+    },
+    {
+      "id": "2611.33497",
+      "relevant": true,
+      "score": 0.55,
+      "reason_zh": "提出约束对齐的RAG框架以处理长文本生成的结构义务，其结合知识图谱与策略约束的检索机制对coding agent处理代码结构约束有潜在启发。"
+    },
+    {
+      "id": "2611.33555",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "AI同行评审检测，属于学术垂直应用，无通用agent方法贡献。"
+    },
+    {
+      "id": "2611.33594",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "多模态嵌入相似度的人类对齐评估基准，属于评估工具，无agent方法。"
+    },
+    {
+      "id": "2611.33615",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "视觉学习对数字感知的解耦研究，属于认知科学与视觉模型训练，无agent相关内容。"
+    },
+    {
+      "id": "2611.33679",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "基于首生成token预测未来位置查询以加速LLM推理，属于推理系统优化，无agent方法。"
+    },
+    {
+      "id": "2611.33715",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "多论文到幻灯片的生成框架，侧重于内容综合与个性化生成，未体现通用agent的规划或工具使用机制。"
+    },
+    {
+      "id": "2611.33745",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "机器人操作的反事实世界模型与规划，属于机器人控制领域，与LLM agent或代码优化距离较远。"
+    },
+    {
+      "id": "2611.33764",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "基于世界模型和反事实自适应学习的建筑能源控制，属于垂直领域强化学习应用，无通用agent贡献。"
+    },
+    {
+      "id": "2611.33775",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "基于VLM和3D Slicer工具的先天性心脏病交互式诊断，属于医疗垂直应用且无通用agent方法贡献。"
+    },
+    {
+      "id": "2611.33788",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "电子健康记录纵向轨迹生成框架，属于医疗垂直应用，无agent方法贡献。"
+    },
+    {
+      "id": "2611.33813",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "神经网络控制系统部署时的局部安全证书修复，属于控制理论与安全保证，无LLM agent相关内容。"
+    },
+    {
+      "id": "2611.33818",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "基于谱最优传输的手语生成，属于垂直领域生成任务，无agent方法。"
+    },
+    {
+      "id": "2611.33946",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "HVAC控制中服务要求的标量化与约束化处理比较，属于控制与优化领域，无agent相关内容。"
+    },
+    {
+      "id": "2611.34011",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "言语行为伦理中撤回义务的形式化，属于AI伦理与逻辑研究，无agent方法。"
+    },
+    {
+      "id": "2611.34190",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "针对重复采样的LLM内容锚定单所有者上下文水印方法，属于LLM安全与版权保护，无agent方法。"
+    },
+    {
+      "id": "2611.34247",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "基于时间知识图谱的LLM药物靶点预测评估，属于生物医疗垂直应用，无通用agent贡献。"
+    },
+    {
+      "id": "2611.34248",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "研究强化学习中基于Shapley值的不确定性解释方法，与LLM Agent或代码优化无关。"
+    },
+    {
+      "id": "2611.34432",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "评估小模型在航空安全垂直领域的知识提取能力，缺乏通用Agent方法贡献。"
+    },
+    {
+      "id": "2611.34563",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "将Edge-AI应用于乳制品加工的预测性维护，属于垂直领域工业物联网应用，无通用Agent方法。"
+    },
+    {
+      "id": "2611.34612",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "提出无需LLM的确定性权重空间编程范式，属于模型权重编辑与内部机制研究，不涉及代码优化Agent。"
+    },
+    {
+      "id": "2611.34698",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "提出基于失败驱动的视觉-语言-动作模型后训练数据飞轮，属于模型训练与数据生成策略，非通用LLM Agent架构。"
+    },
+    {
+      "id": "2611.34708",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "提出时序知识图谱中新兴实体的两阶段推理框架，与LLM Agent或自动代码优化无关。"
+    }
+  ]
+}
