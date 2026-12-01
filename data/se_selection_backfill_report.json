@@ -2,12 +2,12 @@
   "policy": "cs.SE_semopt_relevance",
   "model": "ali/qwen3.7-plus",
   "documents": 1,
-  "cs.SE_occurrences": 2,
-  "unique_arxiv_ids": 2,
-  "selected_unique": 1,
+  "cs.SE_occurrences": 29,
+  "unique_arxiv_ids": 29,
+  "selected_unique": 18,
   "usage": {
-    "prompt_tokens": 904,
-    "completion_tokens": 1008,
-    "total_tokens": 1912
+    "prompt_tokens": 10553,
+    "completion_tokens": 7363,
+    "total_tokens": 17916
   }
 }
