@@ -1,0 +1,335 @@
+{
+  "model": "ali/qwen3.7-plus",
+  "policy": "keep_all_cs.SE_and_semantically_filter_cs.AI_for_SemOpt",
+  "input_records": 54,
+  "input_total": 54,
+  "cs.SE_kept": 1,
+  "cs.AI_candidates": 53,
+  "cs.AI_kept": 5,
+  "output_total": 6,
+  "filter_usage": {
+    "prompt_tokens": 20133,
+    "completion_tokens": 13092,
+    "total_tokens": 33225
+  },
+  "cs.AI_decisions": [
+    {
+      "id": "2612.15599",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "研究AI简历筛选评估中的设计选择敏感性问题，属于评估方法论，与代码优化agent无直接关联"
+    },
+    {
+      "id": "2612.15625",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "使用LLM多反馈循环将化学定义翻译为形式逻辑，是垂直领域应用，缺乏通用agent方法贡献"
+    },
+    {
+      "id": "2612.15631",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "提出用代码作为多模态生成的统一表示，关注生成任务而非代码优化或agent架构"
+    },
+    {
+      "id": "2612.15677",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "基于SAT的多目标布尔优化算法，是数学/组合优化，与程序优化或agent无关"
+    },
+    {
+      "id": "2612.15820",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "AI100关于AI发展趋势的综述报告，非研究方法论文"
+    },
+    {
+      "id": "2612.15861",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "研究agent市场中的验证机制，包含语言模型软件修复实验，涉及contextual matching、验证和effort评估，对coding agent的可靠性与验证设计有启发"
+    },
+    {
+      "id": "2612.15929",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "推荐系统的层次化语义残差学习，与agent或代码优化无关"
+    },
+    {
+      "id": "2612.15956",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "使用LLM对学生代码进行知识掌握标注，是编程教育应用，非通用agent方法"
+    },
+    {
+      "id": "2612.15994",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "自适应学习系统中的前置知识图与冷启动放置，与代码优化agent无关"
+    },
+    {
+      "id": "2612.16069",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "将专家规则编译为神经网络以提高数据效率，是模型训练方法，非agent架构"
+    },
+    {
+      "id": "2612.16098",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "使用LLM构建反事实画像进行广告主激励的uplift建模，是垂直应用无通用方法贡献"
+    },
+    {
+      "id": "2612.16120",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "LLM agent自动化流行病学参数系统综述，是垂直领域agent应用，缺乏通用agent方法创新"
+    },
+    {
+      "id": "2612.16149",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "地质学领域的Toulmin知识图谱框架，用于减少幻觉，是垂直应用"
+    },
+    {
+      "id": "2612.16191",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "网约车平台用户生命周期价值预测的扩散模型，与agent或代码优化无关"
+    },
+    {
+      "id": "2612.16238",
+      "relevant": true,
+      "score": 0.5,
+      "reason_zh": "研究奖励模型中风格覆盖正确性问题，提出后验正确性增强方法，对coding agent输出验证和可靠性评估有参考价值"
+    },
+    {
+      "id": "2612.16343",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "心电图的图神经网络表示学习，医疗领域应用，与agent无关"
+    },
+    {
+      "id": "2612.16370",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "帕金森病语音检测的性别偏差缓解，医疗AI应用，与agent无关"
+    },
+    {
+      "id": "2612.16489",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "网络谣言控制的调度优化，是运筹优化问题，与agent或代码优化无关"
+    },
+    {
+      "id": "2612.16502",
+      "relevant": true,
+      "score": 0.5,
+      "reason_zh": "提出七官能认知架构用于数字孪生，包含知识图谱、贝叶斯网络、规范推理引擎和自模型，使用Lean 4形式化验证，其结构化推理与形式化验证方法对agent可靠性设计有潜在启发"
+    },
+    {
+      "id": "2612.16509",
+      "relevant": true,
+      "score": 0.5,
+      "reason_zh": "与2612.16502为同一DTBrain工作的不同版本，认知架构与形式化验证方法对agent设计有潜在参考价值"
+    },
+    {
+      "id": "2612.16540",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "阿拉伯语查询扩展框架，与代码优化或通用agent无关。"
+    },
+    {
+      "id": "2612.16596",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "LoRA参数高效微调方法，属于纯模型训练，无agent机制。"
+    },
+    {
+      "id": "2612.16618",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "多跳问答的检索重排器，虽涉及检索与推理但非通用agent架构。"
+    },
+    {
+      "id": "2612.16628",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "MDP中的策略因果性理论，属于与程序无关的数学优化。"
+    },
+    {
+      "id": "2612.16666",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "电商多模态相关性的过程奖励模型，属于垂直应用且无agent。"
+    },
+    {
+      "id": "2612.16678",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "论证强度的评估框架，属于逻辑学理论，与agent或代码优化无关。"
+    },
+    {
+      "id": "2612.16700",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "可再生能源预测的模糊随机森林，属于垂直领域应用。"
+    },
+    {
+      "id": "2612.16720",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "统计关系模型精确推理的算法优化，属于理论计算机科学。"
+    },
+    {
+      "id": "2612.16729",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "替代反向传播的局部学习方法，属于纯模型训练机制。"
+    },
+    {
+      "id": "2612.16734",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "电力负荷预测的模糊回归模型，属于垂直领域应用。"
+    },
+    {
+      "id": "2612.16738",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "视觉世界模型中的几何引导规划器，属于强化学习规划而非LLM agent。"
+    },
+    {
+      "id": "2612.16741",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "神经符号学习中的梯度优化，属于纯模型训练与推理增强。"
+    },
+    {
+      "id": "2612.16769",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "医疗分诊中的年龄偏见审计，属于医疗垂直应用。"
+    },
+    {
+      "id": "2612.16815",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "有界溯因推理的算法优化，属于理论计算机科学。"
+    },
+    {
+      "id": "2612.16821",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "文本属性图上的零样本节点分类，属于特定领域的图学习应用。"
+    },
+    {
+      "id": "2612.16824",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "视觉模型Grounding DINO的微调策略，属于纯模型训练。"
+    },
+    {
+      "id": "2612.16910",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "EEG基础模型的预训练评估，属于医疗与脑电垂直应用。"
+    },
+    {
+      "id": "2612.16954",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "风电预测的agent框架，仅将现成agent用于垂直任务且无通用方法贡献。"
+    },
+    {
+      "id": "2612.17000",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "描述逻辑中的自动规划理论，属于理论计算机科学。"
+    },
+    {
+      "id": "2612.17026",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "简历与工作匹配的检索微调，属于人力资源垂直应用。"
+    },
+    {
+      "id": "2612.17076",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "电池健康估计的领域应用，无agent或代码优化相关内容"
+    },
+    {
+      "id": "2612.17139",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "LLM简历筛选的公平性审计，属于垂直应用且无通用agent方法贡献"
+    },
+    {
+      "id": "2612.17144",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "经典自动规划中的DFA剪枝学习，规划思想对agent有间接启发但非LLM agent方法"
+    },
+    {
+      "id": "2612.17152",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "研究LLM对表格OOD输入的响应，属于模型行为分析而非agent方法"
+    },
+    {
+      "id": "2612.17154",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "测试时自适应的校准方法，纯模型训练/适应技术，无agent成分"
+    },
+    {
+      "id": "2612.17169",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "多变量预测模型的审计框架，与agent或代码优化无关"
+    },
+    {
+      "id": "2612.17207",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "Flow Matching的结构化神经参数化，纯模型架构研究，无agent相关内容"
+    },
+    {
+      "id": "2612.17213",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "用RL学习经典时序规划的搜索启发式，规划思想有间接参考价值但非LLM agent方法"
+    },
+    {
+      "id": "2612.17230",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "研究权重空间编辑的安全风险，属AI安全范畴但无agent架构或方法贡献"
+    },
+    {
+      "id": "2612.17234",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "描述逻辑本体的有限表征研究，纯理论知识表示，与agent无关"
+    },
+    {
+      "id": "2612.17241",
+      "relevant": true,
+      "score": 0.5,
+      "reason_zh": "包含multi-agent on-policy蒸馏和generate-verify-refine-select的proof-search流程，其多agent协作与验证-精炼pipeline对coding agent设计有可迁移价值"
+    },
+    {
+      "id": "2612.17253",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "多语言遗憾检测的NLP分类任务，无agent或代码优化内容"
+    },
+    {
+      "id": "2612.17306",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "AI对齐的社会学与哲学视角讨论，无具体agent方法或技术贡献"
+    }
+  ]
+}
