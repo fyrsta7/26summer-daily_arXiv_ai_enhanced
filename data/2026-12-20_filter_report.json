@@ -1,0 +1,443 @@
+{
+  "model": "ali/qwen3.7-plus",
+  "policy": "keep_all_cs.SE_and_semantically_filter_cs.AI_for_SemOpt",
+  "input_records": 82,
+  "input_total": 81,
+  "cs.SE_kept": 10,
+  "cs.AI_candidates": 71,
+  "cs.AI_kept": 12,
+  "output_total": 22,
+  "filter_usage": {
+    "prompt_tokens": 25292,
+    "completion_tokens": 15944,
+    "total_tokens": 41236
+  },
+  "cs.AI_decisions": [
+    {
+      "id": "2612.27260",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "药物警戒领域的重复报告去重，属于垂直应用且无通用agent方法贡献"
+    },
+    {
+      "id": "2612.27282",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "关于activation steering在采样下的可靠性，偏向模型内部控制机制而非agent层面方法"
+    },
+    {
+      "id": "2612.27429",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "军事目标选择中的人类监督建模，垂直应用且与coding agent无关"
+    },
+    {
+      "id": "2612.27533",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "有限字母表策略评估的理论分析，纯MDP理论工作与agent无关"
+    },
+    {
+      "id": "2612.27575",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "关于事实核查的上下文信号，属于信息验证领域而非coding agent"
+    },
+    {
+      "id": "2612.27764",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "健康监测agent，虽有检索和验证结构但属于医疗垂直应用无通用方法贡献"
+    },
+    {
+      "id": "2612.27786",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "建筑平面图生成，虽有规划和验证但属于建筑领域垂直应用"
+    },
+    {
+      "id": "2612.27871",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "VLA策略蒸馏方法，关于机器人控制而非LLM agent"
+    },
+    {
+      "id": "2612.27911",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "材料科学AI benchmark讨论，垂直领域且与coding agent无关"
+    },
+    {
+      "id": "2612.27947",
+      "relevant": true,
+      "score": 0.5,
+      "reason_zh": "提出Decision-Process Cards用于标准化RL在LLM/agent研究中的报告方式，对agent评测方法论有参考价值"
+    },
+    {
+      "id": "2612.27975",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "提出FORGE自引导RL方法，利用失败尝试恢复学习信号进行自我改进，其反思和自我改进机制可迁移到coding agent"
+    },
+    {
+      "id": "2612.27983",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "端侧LLM推理的资源竞争优化，属于系统优化而非agent方法"
+    },
+    {
+      "id": "2612.28056",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "Soft-DTW散度的数学分析，纯理论工作与agent无关"
+    },
+    {
+      "id": "2612.28082",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "VLA模型推理加速，属于系统优化而非LLM agent方法"
+    },
+    {
+      "id": "2612.28106",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "语音AI通话决策benchmark，属于客服垂直应用"
+    },
+    {
+      "id": "2612.28117",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "提出RootReasoner框架，包含RCA特定的CoT模式和自纠正机制，其推理链和自我纠正方法可迁移到代码调试agent"
+    },
+    {
+      "id": "2612.28182",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "LLM半结构化稀疏压缩方法，纯模型压缩工作"
+    },
+    {
+      "id": "2612.28227",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "百万token LLM训练的上下文并行方法，属于训练系统优化"
+    },
+    {
+      "id": "2612.28261",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "使用MCTS优化LLM自推测解码，属于推理加速而非coding agent"
+    },
+    {
+      "id": "2612.28273",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "农业作物病害识别竞赛报告，纯垂直应用无通用方法贡献"
+    },
+    {
+      "id": "2612.28283",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "医疗领域的规则系统，不涉及LLM agent或通用方法。"
+    },
+    {
+      "id": "2612.28298",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "医疗基础模型的跨队列泛化研究，无agent相关内容。"
+    },
+    {
+      "id": "2612.28299",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "脑电图图像检索的视觉特征研究，无agent相关内容。"
+    },
+    {
+      "id": "2612.28321",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "金融领域的Text-to-SQL agent应用，属于垂直任务且无通用方法贡献。"
+    },
+    {
+      "id": "2612.28354",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "利用LLM生成神经网络权重的模型初始化方法，无agent架构或工作流。"
+    },
+    {
+      "id": "2612.28417",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "提出对话历史上下文压缩与选择方法，对agent的长程记忆和上下文管理有启发。"
+    },
+    {
+      "id": "2612.28440",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "铁路点云分割与参数测量，无agent相关内容。"
+    },
+    {
+      "id": "2612.28445",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "联邦学习中的容错与安全检查，无LLM agent相关内容。"
+    },
+    {
+      "id": "2612.28470",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "运动科学领域的LLM评测基准，无agent方法贡献。"
+    },
+    {
+      "id": "2612.28478",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "多教师模型蒸馏与合并方法，属于纯模型训练范畴。"
+    },
+    {
+      "id": "2612.28509",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "长音频LLM评测的声学接地方法，无通用agent架构贡献。"
+    },
+    {
+      "id": "2612.28526",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "基于稀疏概念表示的后门检测，无agent相关内容。"
+    },
+    {
+      "id": "2612.28547",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "医疗预测模型的跨机构域适应，无agent相关内容。"
+    },
+    {
+      "id": "2612.28610",
+      "relevant": true,
+      "score": 0.65,
+      "reason_zh": "提出强化学习中的状态关键性识别与干预预算框架，对agent的长程规划与人类监督有启发。"
+    },
+    {
+      "id": "2612.28622",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "分子基础模型的统一图分词与预训练，无agent相关内容。"
+    },
+    {
+      "id": "2612.28626",
+      "relevant": true,
+      "score": 0.7,
+      "reason_zh": "提出多智能体分层强化学习中的潜在子目标学习方法，对多agent协作与长程任务规划有明显启发。"
+    },
+    {
+      "id": "2612.28679",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "构建游戏NPC生态系统，涉及长程交互、记忆与角色构建agent，对agent的长程任务与记忆管理有参考价值。"
+    },
+    {
+      "id": "2612.28730",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "教育领域的多模态数学错误诊断模型，属于垂直任务且无通用agent方法贡献。"
+    },
+    {
+      "id": "2612.28760",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "LLM商业化与广告变现的经济学仿真，其中的agent指经济学主体而非LLM agent。"
+    },
+    {
+      "id": "2612.28765",
+      "relevant": true,
+      "score": 0.8,
+      "reason_zh": "提出基于行为算子表的Agent世界模型，对通用agent的环境建模、规则推断与复用有直接贡献。"
+    },
+    {
+      "id": "2612.28768",
+      "relevant": true,
+      "score": 0.65,
+      "reason_zh": "提出实时语音agent，自适应交错推理与工具调用，对coding agent的实时反馈和工具使用机制有启发。"
+    },
+    {
+      "id": "2612.28781",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "音频视觉测试时适应方法，与agent或代码优化无关。"
+    },
+    {
+      "id": "2612.28786",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "LLM权重隐写术与水印技术，与agent架构无关。"
+    },
+    {
+      "id": "2612.28790",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "ITSM工单预测的垂直领域应用，无通用agent方法贡献。"
+    },
+    {
+      "id": "2612.28797",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "基于修辞结构理论的文本水印方法，与agent无关。"
+    },
+    {
+      "id": "2612.28806",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "强化学习中基于流的策略安全优化，与程序或agent无关。"
+    },
+    {
+      "id": "2612.28813",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "ASR模型极致压缩方法，属于纯模型压缩范畴。"
+    },
+    {
+      "id": "2612.28822",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "天气预报垂直领域应用，与agent无关。"
+    },
+    {
+      "id": "2612.28874",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "MoE推理的底层GPU通信系统优化，非LLM agent自动代码优化。"
+    },
+    {
+      "id": "2612.28878",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "小语言模型在数学教育中的应用评估，无通用agent方法。"
+    },
+    {
+      "id": "2612.28889",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "人类-AI工作流在数学讲座准备中的案例研究，属于教育HCI范畴。"
+    },
+    {
+      "id": "2612.28891",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "关于AI智能与人类心智的哲学讨论，非技术方法论文。"
+    },
+    {
+      "id": "2612.28907",
+      "relevant": true,
+      "score": 0.7,
+      "reason_zh": "提出自适应上下文压缩方法，通过风险控制的预算分配减少token消耗，对coding agent处理长代码库的上下文管理有直接帮助。"
+    },
+    {
+      "id": "2612.28936",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "预测模型中不确定性的层次结构表示框架，与agent设计关联较弱。"
+    },
+    {
+      "id": "2612.28937",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "时间序列预测的检索增强方法，与代码或通用agent无关。"
+    },
+    {
+      "id": "2612.28948",
+      "relevant": true,
+      "score": 0.55,
+      "reason_zh": "提出多会话心理咨询评测基准，包含持久记忆和状态演化机制，对长程agent的记忆管理和评测框架设计有参考价值。"
+    },
+    {
+      "id": "2612.28976",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "交通流量预测垂直领域应用，与agent无关。"
+    },
+    {
+      "id": "2612.29014",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "同行评审接收预测的垂直应用，无通用agent方法贡献。"
+    },
+    {
+      "id": "2612.29041",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "扩散语言模型serving中的批处理与停止语义优化，属于推理系统底层优化。"
+    },
+    {
+      "id": "2612.29078",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "循环神经网络参数与计算前沿的理论分析，对实际agent架构设计启发有限。"
+    },
+    {
+      "id": "2612.29082",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "研究LLM认知偏差的机制分析，不涉及agent架构或代码优化方法。"
+    },
+    {
+      "id": "2612.29090",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "医疗问卷数据的语义harmonisation与预测建模，属于垂直领域应用且无通用agent方法。"
+    },
+    {
+      "id": "2612.29100",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "警务领域语言AI系统的评估需求讨论，无通用agent方法贡献。"
+    },
+    {
+      "id": "2612.29121",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "使用LLM直接生成神经网络权重用于活动识别，属于模型训练替代方案，不涉及agent设计。"
+    },
+    {
+      "id": "2612.29143",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "AI辅助文献综述的溯源与决策日志系统设计，偏向人机交互与工具UI，对通用agent架构启发有限。"
+    },
+    {
+      "id": "2612.29152",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "提出用于连续信号预测的自回归基础模型架构AutoFlow，无agent相关内容。"
+    },
+    {
+      "id": "2612.29160",
+      "relevant": true,
+      "score": 0.5,
+      "reason_zh": "其长上下文增量缓存与多轮检索融合机制对coding agent处理大型代码库的检索与上下文管理有系统级启发。"
+    },
+    {
+      "id": "2612.29211",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "使用LLM生成心理测量项目的合成响应数据，属于教育心理学垂直应用。"
+    },
+    {
+      "id": "2612.29280",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "多模态情感分析中的博弈论MoE框架，无agent或代码优化相关内容。"
+    },
+    {
+      "id": "2612.29393",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "具身智能物理环境评测benchmark，虽涉及agent评测但偏向3D物理交互，对coding agent启发较小。"
+    },
+    {
+      "id": "2612.29405",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "因果推断中前门调整集的快速算法，属于与程序无关的数学优化。"
+    }
+  ]
+}
