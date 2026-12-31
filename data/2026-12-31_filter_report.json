@@ -1,0 +1,485 @@
+{
+  "model": "ali/qwen3.7-plus",
+  "policy": "keep_all_cs.SE_and_semantically_filter_cs.AI_for_SemOpt",
+  "input_records": 106,
+  "input_total": 99,
+  "cs.SE_kept": 21,
+  "cs.AI_candidates": 78,
+  "cs.AI_kept": 29,
+  "output_total": 50,
+  "filter_usage": {
+    "prompt_tokens": 27435,
+    "completion_tokens": 17269,
+    "total_tokens": 44704
+  },
+  "cs.AI_decisions": [
+    {
+      "id": "2612.45468",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "多准则决策辅助中的偏好启发理论，无LLM agent或代码优化相关内容。"
+    },
+    {
+      "id": "2612.45484",
+      "relevant": true,
+      "score": 0.75,
+      "reason_zh": "提出大规模多agent系统中的免训练工具路由方法，对coding agent的工具检索与选择机制有直接启发。"
+    },
+    {
+      "id": "2612.45506",
+      "relevant": true,
+      "score": 0.65,
+      "reason_zh": "研究企业agent的LLM judge设计与评测方法，其基于SOP的验证思路可迁移至coding agent的输出评估。"
+    },
+    {
+      "id": "2612.45519",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "基于扩散模型的结构导向药物设计，属于AI for Science，无agent或代码优化。"
+    },
+    {
+      "id": "2612.45553",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "将LLM作为辅助工具用于建筑维护计划优化，属于垂直领域应用，无通用agent方法贡献。"
+    },
+    {
+      "id": "2612.45556",
+      "relevant": true,
+      "score": 0.85,
+      "reason_zh": "运筹学建模agent引入可执行Python代码验证与RAG反馈修正机制，与SemOpt的代码验证和迭代优化高度契合。"
+    },
+    {
+      "id": "2612.45560",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "因果分析多agent系统包含可信度门控和独立审查机制，其结合确定性代码与LLM的架构对coding agent可靠性设计有启发。"
+    },
+    {
+      "id": "2612.45601",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "使用LLM agent进行MoE模型多租户部署的能效配置优化，属于系统级超参搜索而非代码或编译器优化。"
+    },
+    {
+      "id": "2612.45611",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "针对LLM推理服务的确定性重放验证框架，属于系统安全与审计，不涉及coding agent或代码优化。"
+    },
+    {
+      "id": "2612.45685",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "机器学习中选择性验证标签的自适应跟进学习理论，纯理论推导，无agent相关内容。"
+    },
+    {
+      "id": "2612.45692",
+      "relevant": true,
+      "score": 0.8,
+      "reason_zh": "为关系数据上的工具调用agent合成最大允许安全防护罩，对coding agent执行过程中的安全控制与护栏设计极具价值。"
+    },
+    {
+      "id": "2612.45710",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "评估AI对人类社会的收益、成本与风险的宏观框架，属于AI伦理与社会学范畴。"
+    },
+    {
+      "id": "2612.45723",
+      "relevant": true,
+      "score": 0.7,
+      "reason_zh": "提出多agent系统跨agent攻击的实时评估靶场，对coding agent的多agent协作安全评测有重要参考价值。"
+    },
+    {
+      "id": "2612.45740",
+      "relevant": false,
+      "score": 0.0,
+      "reason_zh": "关于AI意识与生物自然主义的哲学讨论，与agent工程或代码优化完全无关。"
+    },
+    {
+      "id": "2612.45789",
+      "relevant": true,
+      "score": 0.8,
+      "reason_zh": "通过多目标搜索评估工具调用agent在陈旧状态交接下的鲁棒性，对coding agent的状态管理和鲁棒性评测有直接启发。"
+    },
+    {
+      "id": "2612.45800",
+      "relevant": true,
+      "score": 0.85,
+      "reason_zh": "利用世界模型表示隐藏执行规则的版本空间以进行安全工具调用规划，对coding agent在未知环境下的规划与安全控制极具启发。"
+    },
+    {
+      "id": "2612.45853",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "污水处理厂的数字孪生与时间线工程，属于垂直领域应用，无通用agent方法。"
+    },
+    {
+      "id": "2612.45869",
+      "relevant": true,
+      "score": 0.7,
+      "reason_zh": "提出范式无关的多agent协作Minecraft基准测试，对coding agent的多agent协作模式评估与资源效率分析有迁移价值。"
+    },
+    {
+      "id": "2612.45872",
+      "relevant": true,
+      "score": 0.75,
+      "reason_zh": "提出通过反事实归因和环境生成实现自我进化的在线数据agent，其自我改进与经验复用机制对coding agent的持续学习有启发。"
+    },
+    {
+      "id": "2612.45890",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "基于量子场信息的逆向分子设计生成模型，属于AI for Science，无agent或代码优化。"
+    },
+    {
+      "id": "2612.45895",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "医疗索赔异常调查的垂直应用，未提出通用的agent架构或方法贡献。"
+    },
+    {
+      "id": "2612.45905",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "针对科学构思的LLM推理增强与轨迹合成，偏向模型训练与特定任务推理，缺乏通用agent机制。"
+    },
+    {
+      "id": "2612.45911",
+      "relevant": true,
+      "score": 0.75,
+      "reason_zh": "深入分析了金融agent中经验复用（memory reuse）的可靠性问题，对coding agent复用历史优化经验具有直接的警示和迁移价值。"
+    },
+    {
+      "id": "2612.45919",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "医疗领域的神经符号推理应用，无通用agent方法贡献。"
+    },
+    {
+      "id": "2612.45923",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "评估LLM权重编辑能力，属于纯模型训练与修改机制，无agent。"
+    },
+    {
+      "id": "2612.45929",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "结合权重空间编程的模型自我改进，操作对象为模型权重而非agent的workflow或记忆。"
+    },
+    {
+      "id": "2612.45942",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "研究LLM安全护栏的推理层不稳定性及修复，属于模型安全与对齐，无agent。"
+    },
+    {
+      "id": "2612.45967",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "将agent概念应用于流数据驱动的进化算法，属于运筹学/进化计算领域的垂直应用，无通用LLM agent架构贡献。"
+    },
+    {
+      "id": "2612.45996",
+      "relevant": true,
+      "score": 0.85,
+      "reason_zh": "专门针对App生成（coding agent）benchmark的构建有效性和oracle可靠性进行审计，对代码优化agent的评测设计有直接参考价值。"
+    },
+    {
+      "id": "2612.45999",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "KV-cache量化方法，属于纯模型推理优化，无agent。"
+    },
+    {
+      "id": "2612.46021",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "语音问答中的多模态RAG agent，特定于音频领域，无通用agent方法贡献。"
+    },
+    {
+      "id": "2612.46024",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "蛋白质动力学的扩散模型后训练，属于生物AI，无agent。"
+    },
+    {
+      "id": "2612.46051",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "EEG视觉基础模型，属于医疗/生物AI，无agent。"
+    },
+    {
+      "id": "2612.46053",
+      "relevant": true,
+      "score": 0.95,
+      "reason_zh": "提出Cadence架构，通过playbook和skill library实现LLM agent的有界递归自我改进与长程任务管理，对SemOpt的agent策略迭代和经验库设计有极强启发。"
+    },
+    {
+      "id": "2612.46057",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "原生全模态理解模型训练，无agent。"
+    },
+    {
+      "id": "2612.46061",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "中文行政公文草稿修改的评估，属于NLP文本评估，无agent。"
+    },
+    {
+      "id": "2612.46075",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "分析LLM思考token与人类认知努力的关系，属于推理机制分析，无agent。"
+    },
+    {
+      "id": "2612.46084",
+      "relevant": true,
+      "score": 0.65,
+      "reason_zh": "提出Agentic Searching让LLM自主生成和评估符号程序，这种神经到符号的程序合成机制对代码生成与优化agent有迁移价值。"
+    },
+    {
+      "id": "2612.46157",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "提出通过工具交互获取证据的agentic verifier进行推理验证，其工具使用与验证机制对coding agent的自动测试与执行反馈环节有启发。"
+    },
+    {
+      "id": "2612.46174",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "扩散语言模型的对齐与强化学习研究，属于纯模型训练，无agent。"
+    },
+    {
+      "id": "2612.46180",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "研究循环Transformer的算术电路复用机制，属于模型可解释性范畴，与agent或代码优化无直接关联"
+    },
+    {
+      "id": "2612.46190",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "线性注意力的上下文并行分布式训练优化，属于系统级模型训练加速，无agent成分"
+    },
+    {
+      "id": "2612.46216",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "UML序列图检索的对比微调方法，虽涉及软件工件但核心是视觉-语言检索而非agent"
+    },
+    {
+      "id": "2612.46222",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "扩散模型推理缓存加速方法，属于模型推理优化而非agent"
+    },
+    {
+      "id": "2612.46243",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "自动驾驶VLA模型，垂直领域应用，无通用agent方法贡献"
+    },
+    {
+      "id": "2612.46268",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "综述LLM推理token效率方法，涵盖过程效率与表示效率，对coding agent的推理成本控制有参考价值"
+    },
+    {
+      "id": "2612.46279",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "将LLM agent用于EV充电调度，属垂直应用且无通用agent方法贡献"
+    },
+    {
+      "id": "2612.46307",
+      "relevant": false,
+      "score": 0.1,
+      "reason_zh": "EEG信号痴呆分类的时空双分Transformer，纯医疗AI应用"
+    },
+    {
+      "id": "2612.46319",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "JPEG AI解码器的结构化稀疏化，属于模型压缩/推理优化"
+    },
+    {
+      "id": "2612.46337",
+      "relevant": true,
+      "score": 0.75,
+      "reason_zh": "RECAST框架从黑盒模型提取结构化过程监督信号，可用于agent轨迹蒸馏和推理能力迁移，对coding agent训练有直接价值"
+    },
+    {
+      "id": "2612.46393",
+      "relevant": true,
+      "score": 0.7,
+      "reason_zh": "芯片设计递归自我改进(RSI)综述，提出agent自我修改策略/工具/代码的分级框架，RSI概念和验证边界设计可迁移至coding agent"
+    },
+    {
+      "id": "2612.46397",
+      "relevant": true,
+      "score": 0.85,
+      "reason_zh": "提出无数据agent递归自我改进框架，包含覆盖导向课程、参数化记忆模块，在编码等benchmark上验证自我进化效果，直接相关"
+    },
+    {
+      "id": "2612.46453",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "流体中障碍物形状的可微分优化，纯数学/物理优化问题"
+    },
+    {
+      "id": "2612.46468",
+      "relevant": true,
+      "score": 0.7,
+      "reason_zh": "提出IoT场景大小模型协作agent的端到端评测框架，定义了延迟/能耗/成本等指标分类体系，对agent评测方法论有参考价值"
+    },
+    {
+      "id": "2612.46477",
+      "relevant": false,
+      "score": 0.4,
+      "reason_zh": "VLA机器人模型的记忆注入门控机制改进，虽涉及记忆但限于机器人操控领域"
+    },
+    {
+      "id": "2612.46493",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "循环语言模型自推测解码的关键路径调度，属于推理加速系统优化"
+    },
+    {
+      "id": "2612.46503",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "推测解码的并发验证方法，纯模型推理加速技术"
+    },
+    {
+      "id": "2612.46532",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "光网络场景的神经符号AI方法，垂直领域应用"
+    },
+    {
+      "id": "2612.46573",
+      "relevant": false,
+      "score": 0.35,
+      "reason_zh": "药物研发agent评测benchmark，属垂直领域应用且主要贡献在领域任务设计而非通用agent方法"
+    },
+    {
+      "id": "2612.46600",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "基于SQL推导图的Text-to-SQL检索框架，涉及代码结构检索与token效率优化，对coding agent的检索增强有参考意义"
+    },
+    {
+      "id": "2612.46612",
+      "relevant": true,
+      "score": 0.55,
+      "reason_zh": "LLM agent引导光子设计优化，使用语义理解指导贝叶斯优化并减少仿真次数，其agent-in-loop与工具反馈机制可迁移至代码优化场景"
+    },
+    {
+      "id": "2612.46636",
+      "relevant": false,
+      "score": 0.35,
+      "reason_zh": "灾害评估地理空间agent，属于垂直领域应用，缺乏对coding agent的通用方法贡献"
+    },
+    {
+      "id": "2612.46643",
+      "relevant": false,
+      "score": 0.45,
+      "reason_zh": "多agent框架生成3D世界，虽有planner/builder/reviewer架构但领域特定于3D内容生成"
+    },
+    {
+      "id": "2612.46670",
+      "relevant": true,
+      "score": 0.65,
+      "reason_zh": "Web agent世界建模，将结构变化定位与内容预测解耦以大幅降低延迟，该思路可迁移至coding agent预测代码变更"
+    },
+    {
+      "id": "2612.46713",
+      "relevant": false,
+      "score": 0.35,
+      "reason_zh": "LLM预测几何的理论分析，揭示低维规范子空间假设，但无直接agent方法贡献"
+    },
+    {
+      "id": "2612.46738",
+      "relevant": true,
+      "score": 0.6,
+      "reason_zh": "Minecraft中长程多agent协作benchmark，发现团队规模与协调效率的实证规律，对多agent coding系统设计有参考价值"
+    },
+    {
+      "id": "2612.46772",
+      "relevant": true,
+      "score": 0.8,
+      "reason_zh": "为agentic RL设计特权critic，将任务评估标准（如测试用例、评分规则）作为critic输入，显著提升长程任务RL效率，直接可迁移至coding agent训练"
+    },
+    {
+      "id": "2612.46786",
+      "relevant": true,
+      "score": 0.85,
+      "reason_zh": "LLM生成优化求解器代码并用solver反馈验证，结合进化数据合成与Self-Imitation GRPO，与SemOpt系列高度相关"
+    },
+    {
+      "id": "2612.46789",
+      "relevant": true,
+      "score": 0.55,
+      "reason_zh": "不确定性引导的知识图谱推理agent，通过动态调整探索策略与重试范围排除机制管理执行反馈，方法论可迁移至代码搜索空间探索"
+    },
+    {
+      "id": "2612.46826",
+      "relevant": false,
+      "score": 0.45,
+      "reason_zh": "视觉语言模型路线规划，使用拓扑感知RL，但领域特定于地图路径规划"
+    },
+    {
+      "id": "2612.46910",
+      "relevant": false,
+      "score": 0.45,
+      "reason_zh": "机器人操作agent scaffold，虽有闭环规划与反馈驱动技能设计但领域特定于机器人控制"
+    },
+    {
+      "id": "2612.46915",
+      "relevant": true,
+      "score": 0.55,
+      "reason_zh": "揭示推理模型长上下文注意力稀释问题并提出stateful refresh机制，对处理长代码库的coding agent有启发"
+    },
+    {
+      "id": "2612.46970",
+      "relevant": false,
+      "score": 0.45,
+      "reason_zh": "医疗手术自主AI，虽有仿真自我改进机制但属于医疗垂直应用"
+    },
+    {
+      "id": "2612.46990",
+      "relevant": false,
+      "score": 0.35,
+      "reason_zh": "VLM agent通过图像秘密通信的研究，属于agent安全/通信分析，与代码优化无关"
+    },
+    {
+      "id": "2612.46991",
+      "relevant": false,
+      "score": 0.3,
+      "reason_zh": "神经退行性疾病用药推荐，医疗垂直应用，无通用agent方法贡献"
+    },
+    {
+      "id": "2612.47006",
+      "relevant": true,
+      "score": 0.65,
+      "reason_zh": "研究agent持久记忆中的风险传播问题，提出MemResidue测试框架，对coding agent记忆系统安全设计有直接参考价值"
+    },
+    {
+      "id": "2612.47009",
+      "relevant": false,
+      "score": 0.2,
+      "reason_zh": "使用计算机搜索和形式化验证解决跳棋博弈，与agent或代码优化无关"
+    },
+    {
+      "id": "2612.47147",
+      "relevant": false,
+      "score": 0.45,
+      "reason_zh": "LLM直接写代码生成视频像素，虽有代码生成但领域特定于物理视频模拟"
+    }
+  ]
+}
